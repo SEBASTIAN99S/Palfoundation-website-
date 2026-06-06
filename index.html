@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAL Foundation Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo-area">
+    <img src="pal-logo.png" class="logo">
+    <div>
+      <h1>PAL FOUNDATION</h1>
+      <p>जनतेची सेवा, आमचा संकल्प!</p>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <a href="#">HOME</a>
+  <a href="#">SERVICES</a>
+  <a href="#">SCHEMES</a>
+  <a href="#">CONTACT</a>
+</nav>
+
+<section class="leaders">
+  <div class="leader"><img src="laldhari-pal.jpg">
+    <h3>श्री. लालधारी शेठ पाल संस्थापक</h3>
+  <p class="designation">पाल फाऊंडेशन, मा. उपनगराध्यक्ष क.न.प.</p></div>
+  <div class="leader">
+    <img src="vijay-pal.jpg"><h3>श्री. विजय लालधारी पाल</h3>
+    <p class="designation">BE MBA (London)</p></div>
+  <div class="leader"><img src="ajay-pal.jpg"><h3>श्री. अजय लालजी पाल </h3>
+  <p class="designation">B.E. Civil Engg.</p></div>
+</section>
+
+<div class="main-layout">
+  <div class="services-panel">
+    <h2>ऑनलाइन उपलब्ध सेवा</h2>
+    <button onclick="openForm('Aadhaar Card')">Aadhaar Card</button>
+    <button onclick="openForm('PAN Card')">PAN Card</button>
+    <button onclick="openForm('Domicile Certificate')">Domicile Certificate</button>
+    <button onclick="openForm('Scholarship')">Scholarship</button>
+    <button onclick="openForm('Ayushman Bharat')">Ayushman Bharat</button>
+    <button onclick="openForm('Labour Card')">Labour Card</button>
+  </div>
+
+  <div class="side-panel">
+    <h2>Welcome to PAL Foundation</h2>
+    <p>जनतेची सेवा, आमचा संकल्प!</p>
+  </div>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeModal()">×</span>
+
+    <div id="step1">
+      <h2>Applicant Details</h2>
+      <input placeholder="Full Name" required>
+      <input placeholder="Mobile Number" required>
+      <input placeholder="Address">
+      <input placeholder="Village / City">
+      <input placeholder="District">
+      <button onclick="nextStep()">Next</button>
+    </div>
+
+    <div id="step2" class="hidden">
+      <h2>Document Upload</h2>
+      <div id="docs"></div>
+      <button onclick="submitApp()">Submit</button>
+    </div>
+
+    <div id="step3" class="hidden">
+      <h2>✔ Thank You</h2>
+      <p>Thank You for Choosing PAL FOUNDATION</p>
+      <h3 id="ref"></h3>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

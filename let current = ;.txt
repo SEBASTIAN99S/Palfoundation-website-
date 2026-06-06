@@ -1,0 +1,85 @@
+let current = "";
+
+const docs = {
+    "Aadhaar Card": [
+        "Birth Certificate",
+        "Parent Aadhaar",
+        "Passport Size Photo"
+    ],
+
+    "PAN Card": [
+        "Aadhaar Card",
+        "Passport Size Photo"
+    ],
+
+    "Domicile Certificate": [
+        "Residence Proof",
+        "School Leaving Certificate"
+    ],
+
+    "Scholarship": [
+        "Income Certificate",
+        "Marksheet",
+        "Bank Passbook",
+        "Aadhaar Card"
+    ],
+
+    "Ayushman Bharat": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Income Proof"
+    ],
+
+    "Labour Card": [
+        "Aadhaar Card",
+        "Address Proof",
+        "Work Related Documents"
+    ]
+};
+
+function openForm(service) {
+    current = service;
+
+    document.getElementById("modal").style.display = "flex";
+    document.body.style.overflow = "hidden";
+
+    document.getElementById("step1").classList.remove("hidden");
+    document.getElementById("step2").classList.add("hidden");
+    document.getElementById("step3").classList.add("hidden");
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+    document.body.style.overflow = "auto";
+}
+
+function nextStep() {
+
+    document.getElementById("step1").classList.add("hidden");
+    document.getElementById("step2").classList.remove("hidden");
+
+    let d = document.getElementById("docs");
+    d.innerHTML = "";
+
+    (docs[current] || []).forEach(doc => {
+        d.innerHTML += `
+            <p><strong>${doc}</strong></p>
+            <input type="file">
+        `;
+    });
+}
+
+function submitApp() {
+
+    document.getElementById("step2").classList.add("hidden");
+    document.getElementById("step3").classList.remove("hidden");
+
+    const ref =
+        "PAL-" +
+        new Date().getFullYear() +
+        "-" +
+        Math.floor(100000 + Math.random() * 900000);
+
+    document.getElementById("ref").innerText =
+        "Reference No: " + ref;
+}

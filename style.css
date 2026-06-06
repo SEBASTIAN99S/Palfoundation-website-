@@ -1,0 +1,20 @@
+body{margin:0;font-family:Arial;background:#dfe8f3}
+.topbar{background:#efefef;padding:10px}
+.logo-area{display:flex;align-items:center;gap:15px}
+.logo{width:70px}
+.nav{background:#d9a04d;padding:12px}
+.nav a{color:white;text-decoration:none;margin-right:20px;font-weight:bold}
+.leaders{display:flex;justify-content:flex-end;gap:25px;padding:15px;background:white}
+.leader{display:flex;flex-direction:column;align-items:center;width:110px;text-align:center}
+.leader img{width:110px;height:110px;object-fit:cover;border-radius:8px}
+.leader h3,.leader .designation{margin:9px 0 0;font-size:13px}
+.main-layout{display:flex;padding:20px;gap:20px}
+.services-panel{flex:2;background:#234d7a;color:white;padding:20px;border-radius:8px}
+.services-panel button{display:block;width:100%;margin:8px 0;padding:12px}
+.side-panel{flex:1;background:#2ca44f;color:white;padding:20px;border-radius:8px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);justify-content:center;align-items:center}
+.modal-box{background:white;width:80%;max-width:700px;height:80vh;overflow:auto;padding:20px;position:relative}
+.close{position:absolute;right:15px;top:10px;font-size:30px;cursor:pointer}
+.hidden{display:none}
+input{display:block;width:95%;padding:10px;margin:10px 0}
+button{cursor:pointer}
